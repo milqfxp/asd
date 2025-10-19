@@ -31,7 +31,7 @@ cuda = ["torch==1.10.*"]
 
 [dependency-groups]
 # Dev/test dependencies
-dev = ["pytest"]
+dev = ["pytest", "torch==1.10.2"]
 
 # Map extras -> PyTorch wheel indexes so uv knows where to fetch torch
 [tool.uv.sources]

@@ -1,0 +1,28 @@
+# --- INSTRUKCJA INSTALACJI APLIKACJI VOICE CLONE ---
+
+Dziękujemy za skorzystanie z naszej aplikacji! Aby ją zainstalować, postępuj zgodnie z poniższymi krokami.
+
+## KROK 1: Uruchomienie skryptu instalacyjnego
+
+1.  **Kliknij prawym przyciskiem myszy na plik `setup.ps1`**, który znajduje się w tym folderze.
+2.  Z menu kontekstowego wybierz opcję **"Uruchom za pomocą programu PowerShell"** (Run with PowerShell).
+
+    *   *Uwaga:* Jeśli pojawi się komunikat o błędzie dotyczącym zasad wykonywania skryptów (Execution Policies), otwórz PowerShell jako administrator i wpisz komendę:
+        `Set-ExecutionPolicy RemoteSigned`
+        a następnie naciśnij Enter i potwierdź, wpisując `T`. Po tym spróbuj ponownie uruchomić skrypt.
+
+## KROK 2: Poczekaj na zakończenie instalacji
+
+*   Skrypt instalacyjny automatycznie pobierze i zainstaluje wszystkie potrzebne komponenty. Może to potrwać kilka minut, w zależności od szybkości Twojego łącza internetowego.
+*   Proces instalacji jest w pełni zautomatyzowany. Prosimy o cierpliwość.
+
+## KROK 3: Uruchom aplikację
+
+*   Po zakończeniu instalacji, na Twoim pulpicie pojawi się nowy skrót o nazwie **"Voice Clone Toolbox"**.
+*   **Kliknij dwukrotnie ten skrót**, aby uruchomić aplikację.
+
+I to wszystko! Aplikacja jest gotowa do użycia.
+
+Jeśli napotkasz jakiekolwiek problemy, upewnij się, że masz zainstalowanego Pythona 3.9 oraz że podczas jego instalacji zaznaczyłeś opcję "Add Python to PATH".
+
+Miłego korzystania!
