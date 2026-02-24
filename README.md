@@ -62,3 +62,8 @@ Pretrained models are now downloaded automatically. If this doesn't work for you
 ### (Optional) Download Datasets
 
 For playing with the toolbox alone, I only recommend downloading [`LibriSpeech/train-clean-100`](https://www.openslr.org/resources/12/train-clean-100.tar.gz). Extract the contents as `<datasets_root>/LibriSpeech/train-clean-100` where `<datasets_root>` is a directory of your choosing. Other datasets are supported in the toolbox, see [here](https://github.com/CorentinJ/Real-Time-Voice-Cloning/wiki/Training#datasets). You're free not to download any dataset, but then you will need your own data as audio files or you will have to record it with the toolbox.
+
+## Projekt etapowy: NAS + CCTV AI
+
+Dla planu realizacji krok po kroku (po polsku) zobacz: `docs/nas_ai_project_plan_pl.md`.
+Instrukcja startowa dla osoby, która nie używała wcześniej Codex: `docs/start_here_pl.md`.
