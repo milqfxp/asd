@@ -1,0 +1,38 @@
+mqtt:
+  host: mosquitto
+  user: ""
+  password: ""
+
+detectors:
+  gpu:
+    type: tensorrt
+
+objects:
+  track:
+    - person
+    - car
+
+record:
+  enabled: true
+  retain:
+    days: 7
+    mode: motion
+
+snapshots:
+  enabled: true
+  retain:
+    default: 14
+
+cameras:
+  wjazd:
+    ffmpeg:
+      hwaccel_args: preset-nvidia-h264
+      inputs:
+        - path: rtsp://admin:HASLO@192.168.1.50:554/Streaming/Channels/101
+          roles:
+            - detect
+            - record
+    detect:
+      width: 1280
+      height: 720
+      fps: 5
