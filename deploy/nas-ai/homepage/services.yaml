@@ -1,0 +1,10 @@
+- Infrastruktura:
+    - Portainer:
+        href: http://localhost:9000
+        description: Zarządzanie kontenerami
+    - Nginx Proxy Manager:
+        href: http://localhost:81
+        description: Reverse proxy + certyfikaty
+    - Frigate:
+        href: http://localhost:5000
+        description: NVR / analiza kamer
