@@ -66,7 +66,8 @@ services:
         target: /tmp/cache
         tmpfs:
           size: 1000000000
-    gpus: all
+    gpus:
+      - all
 
   homepage:
     image: ghcr.io/gethomepage/homepage:latest

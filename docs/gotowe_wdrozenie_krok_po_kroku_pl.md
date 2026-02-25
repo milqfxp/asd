@@ -30,7 +30,10 @@ Przejdź do niego:
 ```bash
 cd deploy/nas-ai
 cp .env.example .env
+chmod +x ./scripts/*.sh
 ```
+
+> Po kopiowaniu plików na NAS prawa wykonywania mogą się zgubić — dlatego od razu dodaj `chmod +x ./scripts/*.sh`.
 
 ## 3) Uzupełnij konfigurację (.env)
 Edytuj plik `.env` i ustaw:

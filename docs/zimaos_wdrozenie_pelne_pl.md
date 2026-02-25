@@ -45,7 +45,10 @@ Po zalogowaniu SSH na ZimaOS:
 ```bash
 cd /DATA/AppData/nas-ai
 cp .env.example .env
+chmod +x ./scripts/*.sh
 ```
+
+> Po kopiowaniu plików na NAS prawa wykonywania mogą się zgubić — dlatego od razu dodaj `chmod +x ./scripts/*.sh`.
 
 ### Opcja B: przez menedżer plików ZimaOS
 - Utwórz folder `/DATA/AppData/nas-ai`

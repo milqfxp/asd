@@ -33,7 +33,10 @@ main() {
   docker info >/dev/null
 
   info "Walidacja compose"
-  docker compose --env-file .env.example -f docker-compose.yml config >/dev/null
+  if ! docker compose --env-file .env.example -f docker-compose.yml config >/dev/null; then
+    err "Walidacja compose nie przeszła. Sprawdź format 'gpus' w usłudze frigate (powinno być: gpus: [all])."
+    exit 1
+  fi
 
   info "Preflight zakończony."
 }
